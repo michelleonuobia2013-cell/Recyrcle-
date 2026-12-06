@@ -1,0 +1,18 @@
+{
+  "users": [
+    {
+      "id": "9a6d4258-e97e-4d46-b7c9-98b37fbe1a0c",
+      "username": "verif_1796579530",
+      "email": "verif_1796579530@example.com",
+      "passwordHash": "cab03790a5e611033d7521ee0afeb4b1:69837c1f6f268f3ac2d0e0b1cfdc6fa08e39d9654903c4883b3907e028c2d1fcbaebfed317ab3467b4d99f99c163d24345bc87cf0cf1fbcb4f1e0bf2feb7aa9d",
+      "customization": {
+        "displayName": "verif_1796579530",
+        "coatColor": "#2c302e",
+        "lanternTint": "#f5d08a",
+        "archetype": "sibling"
+      },
+      "createdAt": "2026-12-06T17:52:10.284Z"
+    }
+  ],
+  "saves": {}
+}

@@ -1,0 +1,99 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: "IM Fell English", Georgia, serif;
+    --font-body: "Spectral", Georgia, serif;
+    --font-mono: "JetBrains Mono", ui-monospace, monospace;
+    --bg-canvas: #0b0e0d;
+    --bg-surface: #121716;
+    --border-hairline: rgba(230, 225, 214, 0.12);
+    --text-bone: #e6e1d6;
+    --text-ash: #9aa09b;
+    --accent-crimson: #8c1d1d;
+  }
+
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: var(--bg-canvas);
+    color: var(--text-bone);
+    font-family: var(--font-body);
+    overflow: hidden;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-body {
+  font-family: var(--font-body);
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle analog film grain & CRT scanline overlay (pure CSS, zero backdrop-blur) */
+.film-grain {
+  background-image:
+    radial-gradient(circle at 50% 45%, transparent 48%, rgba(4, 6, 6, 0.72) 100%),
+    repeating-linear-gradient(
+      0deg,
+      rgba(255, 255, 255, 0.014) 0px,
+      rgba(255, 255, 255, 0.014) 1px,
+      transparent 1px,
+      transparent 3px
+    );
+  pointer-events: none;
+}
+
+.theme-red-light-overlay {
+  background: radial-gradient(circle at 50% 50%, rgba(120, 14, 14, 0.16) 0%, rgba(35, 3, 3, 0.58) 100%);
+  pointer-events: none;
+}
+
+.theme-darkness-overlay {
+  background: radial-gradient(circle at 50% 50%, transparent 18%, rgba(0, 0, 0, 0.88) 78%);
+  pointer-events: none;
+}
+
+@keyframes subtleFlicker {
+  0%, 100% { opacity: 1; }
+  48% { opacity: 0.96; }
+  50% { opacity: 0.86; }
+  52% { opacity: 0.98; }
+}
+
+.animate-candle-flicker {
+  animation: subtleFlicker 4.5s infinite ease-in-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-candle-flicker {
+    animation: none;
+  }
+}
+
+/* Custom thin dark scrollbars for modals */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0d1110;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(230, 225, 214, 0.2);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(140, 29, 29, 0.65);
+}

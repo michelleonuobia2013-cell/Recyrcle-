@@ -1,0 +1,6 @@
+{
+  "name": "RECYRCLE",
+  "description": "Nothing is where it belongs. Every exit leads somewhere else. A psychological horror exploration game set in an impossible living mansion.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
